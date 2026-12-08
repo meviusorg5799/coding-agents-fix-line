@@ -1,0 +1,1 @@
+Before claiming any fix is done, run the exact failing test yourself and paste its output verbatim — a passing test you never executed is not evidence, it is a guess.
